@@ -1,41 +1,73 @@
-## Olá, Eu sou o Gabriel
- <p align="center" width="100%"><br>
-   <img align="center" height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielplaza&layout=compact&langs_count=16&theme=github_dark"/>
-   <br><br>
-   <img align="center" src="https://github-readme-stats.vercel.app/api?username=gabrielplaza&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide=issues"/>
- <br>
+<div align="center">
 
-  ##
+# Gabriel Duarte Plaza
 
-### Habilidades
-<p align="center" width="100%"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Laravel" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg">
-  <img align="center" alt="PHP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-plain.svg">
-  <img align="center" alt="Nodejs" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="PostgreSQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-<br>
+**Backend & Full Stack Engineer (Pleno)** · **6+ anos de experiência**  
+`Go (Golang)` · `Node.js (NestJS)` · `TypeScript` · `PHP (Laravel)` · `Microsserviços & Integração ERP`
+
+<p>
+  <a href="https://www.linkedin.com/in/gabriel-duarte-plaza/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:gabriel.duarte.plaza@hotmail.com">
+    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook" />
+  </a>
 </p>
 
- ##
+</div>
 
- ### Contato 
+---
 
-<p align="center" width="100%"><br>
-  <a href="https://www.linkedin.com/in/gabriel-duarte-plaza/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href = "mailto: gabriel.duarte.plaza@hotmail.com"><img src="https://img.shields.io/badge/-Outlook-%230078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" target="_blank"></a>
- <br>
+### Sobre mim
+
+Engenheiro de Software Backend & Full Stack com mais de 6 anos projetando, escalando e modernizando sistemas corporativos de alta criticidade.
+
+- **Modernização de Legados:** Liderança técnica na migração gradual de monólitos PHP para arquiteturas modulares e desacopladas em **Go** e **Node.js (NestJS / TypeScript)** com **React**.
+- **Sistemas Críticos & ERP:** Integração direta com **TOTVS Protheus (SQL Server)**, webservices governamentais (**SEFAZ / SERPRO**), CRMs, fluxos financeiros/fiscais e plataformas de *Procurement (Request to Pay)*.
+- **Arquitetura & Mensageria:** Aplicação prática de **Clean Architecture**, **DDD**, **SOLID**, **Transactional Outbox**, processamento assíncrono com filas/mensageria e cache distribuído com **Redis**.
+- **Formação Contínua:** Bacharel em Ciência da Computação (UNIP) e pós-graduando em **Desenvolvimento Avançado em Go — GoExpert (Full Cycle)**.
+- **AI-Assisted Engineering:** Uso corporativo de agentes e assistentes de código (**Claude** e **Google Antigravity**) integrados ao fluxo de engenharia para design arquitetural, geração de testes, documentação (ADRs/OpenAPI) e revisão técnica.
+
+---
+
+### Projeto em Destaque
+
+| Projeto | Foco Arquitetural | Stack |
+| :--- | :--- | :--- |
+| [**Strangler Payment Gateway**](https://github.com/gabrielplaza/strangler-payment-gateway) | Migração de monólito legado PHP com **Strangler Fig**, **Clean Architecture**, **DDD**, **Transactional Outbox** e **Idempotência** | Go · PHP · Nginx · MySQL · Redis · Kafka (Redpanda) · Docker |
+
+---
+
+### Stack & Ferramentas
+
+<div align="center">
+
+**Backend & Linguagens**  
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+
+**Bancos de Dados, Cache & Mensageria**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+**Frontend, Infra & Qualidade**  
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+</div>
+
+---
+
+<p align="center">
+  <img src="https://github.com/gabrielplaza/gabrielplaza/blob/output/github-contribution-grid-snake2.svg" alt="Contribution snake animation" />
 </p>
-
- ##
-
-<p align="center" width="100%">
- 
- ![snake animation](https://github.com/gabrielplaza/gabrielplaza/blob/output/github-contribution-grid-snake2.svg)
-
-</p
