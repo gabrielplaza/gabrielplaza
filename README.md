@@ -3,7 +3,7 @@
 # Gabriel Duarte Plaza
 
 **Backend & Full Stack Engineer (Pleno)** · **6+ anos de experiência**  
-`Go (Golang)` · `Node.js (NestJS)` · `TypeScript` · `PHP (Laravel)` · `Microsserviços & Integração ERP`
+`Go (Golang)` · `Node.js (NestJS)` · `TypeScript` · `PHP (Laravel)` · `Vue.js & React` · `Microsserviços & ERP`
 
 <p>
   <a href="https://www.linkedin.com/in/gabriel-duarte-plaza/" target="_blank">
@@ -20,9 +20,9 @@
 
 ### Sobre mim
 
-Engenheiro de Software Backend & Full Stack com mais de 6 anos projetando, escalando e modernizando sistemas corporativos de alta criticidade.
+Engenheiro de Software Backend & Full Stack com mais de **6 anos de experiência** projetando, escalando e modernizando sistemas corporativos de alta criticidade.
 
-- **Modernização de Legados:** Liderança técnica na migração gradual de monólitos PHP para arquiteturas modulares e desacopladas em **Go** e **Node.js (NestJS / TypeScript)** com **React**.
+- **Modernização de Legados:** Liderança técnica na migração gradual de monólitos PHP para arquiteturas modulares e desacopladas em **Go** e **Node.js (NestJS / TypeScript)** com **React** e **Vue.js**.
 - **Sistemas Críticos & ERP:** Integração direta com **TOTVS Protheus (SQL Server)**, webservices governamentais (**SEFAZ / SERPRO**), CRMs, fluxos financeiros/fiscais e plataformas de *Procurement (Request to Pay)*.
 - **Arquitetura & Mensageria:** Aplicação prática de **Clean Architecture**, **DDD**, **SOLID**, **Transactional Outbox**, processamento assíncrono com filas/mensageria e cache distribuído com **Redis**.
 - **Formação Contínua:** Bacharel em Ciência da Computação (UNIP) e pós-graduando em **Desenvolvimento Avançado em Go — GoExpert (Full Cycle)**.
@@ -30,11 +30,12 @@ Engenheiro de Software Backend & Full Stack com mais de 6 anos projetando, escal
 
 ---
 
-### Projeto em Destaque
+### Projetos em Destaque
 
-| Projeto | Foco Arquitetural | Stack |
+| Projeto | Foco Arquitetural & Técnico | Stack |
 | :--- | :--- | :--- |
 | [**Strangler Payment Gateway**](https://github.com/gabrielplaza/strangler-payment-gateway) | Migração de monólito legado PHP com **Strangler Fig**, **Clean Architecture**, **DDD**, **Transactional Outbox** e **Idempotência** | Go · PHP · Nginx · MySQL · Redis · Kafka (Redpanda) · Docker |
+| [**Client-Server API (Cotação USD-BRL)**](https://github.com/gabrielplaza/goexpert-client-server-api) | API Go com timeouts estritos via `context.WithTimeout` (API externa + SQLite), cliente CLI e interface web reativa | Go · SQLite · Vue.js 3 · Vite |
 
 ---
 
@@ -54,10 +55,12 @@ Engenheiro de Software Backend & Full Stack com mais de 6 anos projetando, escal
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 
 **Frontend, Infra & Qualidade**  
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
