@@ -75,7 +75,7 @@ Engenheiro de Software Backend & Full Stack com mais de **6 anos de experiência
 ### Estatísticas & Contribuições
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=gabrielplaza&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabrielplaza&theme=tokyonight" alt="GitHub Stats" />
   <img height="165em" src="https://streak-stats.demolab.com?user=gabrielplaza&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
 </div>
 
