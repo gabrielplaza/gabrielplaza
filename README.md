@@ -2,8 +2,9 @@
 
 # Gabriel Duarte Plaza
 
-**Backend & Full Stack Engineer (Pleno)** · **6+ anos de experiência**  
-`Go (Golang)` · `Node.js (NestJS)` · `TypeScript` · `PHP (Laravel)` · `Vue.js & React` · `Microsserviços & ERP`
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=42B883&center=true&vCenter=true&width=620&lines=Backend+%26+Full+Stack+Engineer+(Pleno)+%C2%B7+6%2B+anos;Go+(Golang)+%C2%B7+Clean+Architecture+%26+DDD;Node.js+(NestJS)+%C2%B7+TypeScript+%C2%B7+Vue.js+%26+React;Microsservi%C3%A7os+%26+Integra%C3%A7%C3%A3o+ERP" alt="Typing SVG" />
+</p>
 
 <p>
   <a href="https://www.linkedin.com/in/gabriel-duarte-plaza/" target="_blank">
@@ -70,6 +71,13 @@ Engenheiro de Software Backend & Full Stack com mais de **6 anos de experiência
 </div>
 
 ---
+
+### Estatísticas & Contribuições
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=gabrielplaza&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="165em" src="https://streak-stats.demolab.com?user=gabrielplaza&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
+</div>
 
 <p align="center">
   <img src="https://github.com/gabrielplaza/gabrielplaza/blob/output/github-contribution-grid-snake2.svg" alt="Contribution snake animation" />
